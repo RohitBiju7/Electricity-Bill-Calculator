@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <form>
+   <!-- Heading -->
+    <h2>---------------------------------------------</h2>
+    <h1>Electricity Bill Calculator</h1>
+    <h2>---------------------------------------------</h2>
+
+    <!-- Input Details -->
+    
+        <label>Customer Name: </label>
+        <input type="text" id="name">
+        <br><br>
+
+        
+        <label>Units Consumed: </label>
+        <input type="number" id="units">
+        <br><br>
+
+        <button type="button" onclick="calculateBill()" id="calculate-btn">Calculate Bill</button>
+        <button type="button" onclick="resetForm()" id="clear-btn">Clear</button>
+
+        <h2>---------------------------------------------</h2>
+        
+        <div id="display-result"></div>
+
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
