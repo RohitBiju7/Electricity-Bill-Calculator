@@ -29,7 +29,7 @@ function calculateBill() {
     }
 
     // Display the result
-    displayResult = document.getElementById("display-result");
+    const displayResult = document.getElementById("display-result");
     displayResult.innerHTML = "Customer Name: " + name + "<br><br>" + "Units Consumed: " + units + "<br><br>" + "Total Bill: ₹" + rate + "<br>" + "<h2>---------------------------------------------</h2>";
 }
 
